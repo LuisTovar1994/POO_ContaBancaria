@@ -24,7 +24,7 @@ class ContaPoupanca (
         get() = saldo
 
 
-    fun aplicarRndimento(){
+    fun aplicarRendimento(){
         val rendimento = saldo.multiply(taxaRendimento)
         saldo = saldo.add(rendimento).setScale(2, RoundingMode.HALF_UP)
     }
